@@ -1,5 +1,5 @@
 # Unravelling-Unemployment-Challenges-in-Africa
-A Research analysis exploring unemployment and education data across six African countries to investigate patterns and differences.
+A research analysis exploring unemployment and education data across six African countries to investigate patterns and differences.
 
 ## Project Overview
 Unemployment is not driven by a single factor. This project examines unemployment across **53 African countries using 2015 observations**, with a focus on gender disparities and selected socioeconomic indicators.
@@ -124,7 +124,7 @@ The dashboard focuses on:
 - Gender gap
 - Country-level unemployment comparisons
 
-<img width="7130" height="5861" alt="Github" src="https://github.com/user-attachments/assets/53dc7d3d-ada0-4bfc-affd-773bc0d40a7d" />
+<<img width="933" height="742" alt="Screenshot 2026-12-04 132042" src="https://github.com/user-attachments/assets/ef65a1ea-4ce3-4553-b24b-4a77b7551f86" />
 
 ---
 
